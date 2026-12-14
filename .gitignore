@@ -1,0 +1,30 @@
+# Environment & API keys (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python / Backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local cloned repos & ChromaDB vector store
+backend/chroma_data/
+backend/data/repos/
+backend/data/vector_store/
+backend/data/summaries/
+backend/.test_chroma/
+
+# Node / Vite Frontend
+node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

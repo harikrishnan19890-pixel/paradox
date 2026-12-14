@@ -1,0 +1,6 @@
+{
+  "name": "RepoMind",
+  "description": "AI-powered GitHub repository analyzer and codebase assistant for exploring architecture, structure, and source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
